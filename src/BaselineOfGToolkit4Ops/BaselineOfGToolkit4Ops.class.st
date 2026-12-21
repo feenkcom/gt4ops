@@ -10,7 +10,7 @@ BaselineOfGToolkit4Ops >> baseline: spec [
 	spec for: #'common' do: [
 		spec
 			baseline: 'YAMLParser' with: [
-				spec repository: 'github://j-brant/SmaCC:d061540d5c870a39e74f37aab43547423277690b/src' ].
+				spec repository: 'github://j-brant/SmaCC:746c99740e92f669126c0f048f672e106ff32454/src' ].
 
 		spec package: 'Gt4GitLab' with: [
 			spec requires: #(#YAMLParser) ].
